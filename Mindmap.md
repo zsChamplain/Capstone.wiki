@@ -1,6 +1,8 @@
 ![Mindmap](https://github.com/zsChamplain/Capstone/blob/master/mindmap.png)
 
+[Mindmup source code](https://github.com/zsChamplain/Capstone/blob/master/mindmap.mup)
 
+[Mindmup Google Drive](https://drive.google.com/file/d/1I8hZqncTUFMNmzYKrpRAnXkgHXcxU46T/view?usp=sharing)
 
 * Programming language
 	* Design
