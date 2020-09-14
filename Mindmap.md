@@ -1,4 +1,6 @@
-# Mindmap
+![Mindmap](https://github.com/zsChamplain/Capstone/blob/master/mindmap.png)
+
+
 
 * Programming language
 	* Design
