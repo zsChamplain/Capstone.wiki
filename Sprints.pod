@@ -46,7 +46,7 @@ Finalize data structures for abstract syntax and further develop features for ty
 
 =item *
 
-Revise past chapters and write chapter 4 of capstone paper
+Revise past chapters and begin writing chapter 4 of capstone paper
 
 =back
 
