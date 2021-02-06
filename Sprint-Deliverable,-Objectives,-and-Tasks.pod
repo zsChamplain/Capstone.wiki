@@ -1,0 +1,55 @@
+=pod
+
+=encoding utf8
+
+=head1 Sprint 1
+
+=over
+
+=item 1
+
+Tokenization - getting the compiler to read in source text.
+
+=item 2
+
+Objectives:
+
+=over
+
+=item *
+
+Write working tokenizer
+
+=item *
+
+Finish designing core data structures
+
+=item *
+
+Add to capstone paper chapters
+
+=back
+
+=item 3
+
+Discrete tasks:
+
+=over
+
+=item *
+
+Finalize and document syntax for implementation in compiler
+
+=item *
+
+Finalize data structures for abstract syntax and further develop features for type system and code validity verification
+
+=item *
+
+Revise past chapters and write chapter 4 of capstone paper
+
+=back
+
+=back
+
+=cut
