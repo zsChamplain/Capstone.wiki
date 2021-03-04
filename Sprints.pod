@@ -2,6 +2,58 @@
 
 =encoding utf8
 
+
+B<Sprint 2 :>
+
+=over
+
+=item 1
+
+Writing - getting the compiler to output rudimentary assembly
+
+=item 2
+
+Objectives :
+
+=over
+
+=item *
+
+Finish tokenizer
+
+=item *
+
+Get simple assembly output
+
+=item *
+
+Add to capstone paper chapters (mostly chapter four)
+
+=back
+
+=item 3
+
+Discrete tasks :
+
+=over
+
+=item *
+
+Finish tokenizer implementation (complete data structures)
+
+=item *
+
+Start writing Linux Netwide assembly output code
+
+=item *
+
+Revise past chapters and continue writing chapter 4 of capstone paper
+
+=back
+
+=back
+
+
 B<Sprint 1 :>
 
 =over
