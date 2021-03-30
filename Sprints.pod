@@ -3,6 +3,53 @@
 =encoding utf8
 
 
+B<Sprint 3 :>
+
+=over
+
+=item 1
+
+Verification - having the compiler check the code and print useful error messages as needed
+
+=item 2
+
+Objectives :
+
+=over
+
+=item *
+
+Finish verification code
+
+=item *
+
+Add to capstone paper chapters
+
+=back
+
+=item 3
+
+Discrete tasks :
+
+=over
+
+=item *
+
+Finish symbols table implementation
+
+=item *
+
+Continue writing Linux Netwide assembly output code
+
+=item *
+
+Keep working on ch 4 and poster
+
+=back
+
+=back
+
+
 B<Sprint 2 :>
 
 =over
